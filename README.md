@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
@@ -57,4 +59,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0145-binary-tree-postorder-traversal) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
