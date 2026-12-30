@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0171-excel-sheet-column-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -75,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
+## Math
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
