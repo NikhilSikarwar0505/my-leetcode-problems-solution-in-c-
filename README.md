@@ -80,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0171-excel-sheet-column-number) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
