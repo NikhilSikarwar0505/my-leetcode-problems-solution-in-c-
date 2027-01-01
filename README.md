@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0190-reverse-bits) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/NikhilSikarwar0505/my-leetcode-problems-solution-in-c-/tree/master/0190-reverse-bits) |
 ## Sorting
 |  |
 | ------- |
